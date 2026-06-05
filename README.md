@@ -10,7 +10,7 @@ A simple React application that fetches and displays users from the JSONPlacehol
 ✅ Display users in responsive cards  
 ✅ Loading state  
 ✅ Error handling  
-✅ Modern Tailwind CSS design  
+✅ Modern Tailwind CSS design
 
 ---
 
@@ -53,4 +53,4 @@ https://jsonplaceholder.typicode.com/users
 
 # 👨‍💻 Author
 
-Alex Kiprop
+Ronald Mwangi
